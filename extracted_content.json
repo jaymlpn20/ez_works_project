@@ -1,0 +1,504 @@
+{
+  "source_file": "C:\\CodingMaterial\\Project_ezworks\\Source_2 Row 5 Column (1).pptx",
+  "slide_count": 1,
+  "slides": [
+    {
+      "slide_number": 1,
+      "layout_name": "Default",
+      "shapes": [
+        {
+          "name": "Title 19",
+          "shape_type": "PLACEHOLDER (14)",
+          "placeholder_type": "title",
+          "slide_index": 1,
+          "paragraphs": [
+            {
+              "level": 0,
+              "text": "2 row 5 column",
+              "is_bullet": false
+            }
+          ],
+          "full_text": "2 row 5 column",
+          "position_emu": {
+            "left": 554736,
+            "top": 519011
+          },
+          "position_inch": {
+            "left": 0.6067,
+            "top": 0.5676
+          }
+        },
+        {
+          "name": "c1",
+          "shape_type": "TEXT_BOX (17)",
+          "placeholder_type": null,
+          "slide_index": 1,
+          "paragraphs": [
+            {
+              "level": 0,
+              "text": "Partnership",
+              "is_bullet": false
+            }
+          ],
+          "full_text": "Partnership",
+          "position_emu": {
+            "left": 2049879,
+            "top": 1700344
+          },
+          "position_inch": {
+            "left": 2.2418,
+            "top": 1.8595
+          }
+        },
+        {
+          "name": "c2",
+          "shape_type": "TEXT_BOX (17)",
+          "placeholder_type": null,
+          "slide_index": 1,
+          "paragraphs": [
+            {
+              "level": 0,
+              "text": "Plan",
+              "is_bullet": false
+            }
+          ],
+          "full_text": "Plan",
+          "position_emu": {
+            "left": 3994007,
+            "top": 1700344
+          },
+          "position_inch": {
+            "left": 4.3679,
+            "top": 1.8595
+          }
+        },
+        {
+          "name": "c3",
+          "shape_type": "TEXT_BOX (17)",
+          "placeholder_type": null,
+          "slide_index": 1,
+          "paragraphs": [
+            {
+              "level": 0,
+              "text": "Team",
+              "is_bullet": false
+            }
+          ],
+          "full_text": "Team",
+          "position_emu": {
+            "left": 5938135,
+            "top": 1700344
+          },
+          "position_inch": {
+            "left": 6.494,
+            "top": 1.8595
+          }
+        },
+        {
+          "name": "c4",
+          "shape_type": "TEXT_BOX (17)",
+          "placeholder_type": null,
+          "slide_index": 1,
+          "paragraphs": [
+            {
+              "level": 0,
+              "text": "Target",
+              "is_bullet": false
+            }
+          ],
+          "full_text": "Target",
+          "position_emu": {
+            "left": 7882268,
+            "top": 1700344
+          },
+          "position_inch": {
+            "left": 8.6202,
+            "top": 1.8595
+          }
+        },
+        {
+          "name": "r1",
+          "shape_type": "AUTO_SHAPE (1)",
+          "placeholder_type": null,
+          "slide_index": 1,
+          "paragraphs": [
+            {
+              "level": 0,
+              "text": "Point 1",
+              "is_bullet": false
+            }
+          ],
+          "full_text": "Point 1",
+          "position_emu": {
+            "left": 554736,
+            "top": 2601602
+          },
+          "position_inch": {
+            "left": 0.6067,
+            "top": 2.8451
+          }
+        },
+        {
+          "name": "r2",
+          "shape_type": "AUTO_SHAPE (1)",
+          "placeholder_type": null,
+          "slide_index": 1,
+          "paragraphs": [
+            {
+              "level": 0,
+              "text": "Point 2",
+              "is_bullet": false
+            }
+          ],
+          "full_text": "Point 2",
+          "position_emu": {
+            "left": 554736,
+            "top": 4158916
+          },
+          "position_inch": {
+            "left": 0.6067,
+            "top": 4.5482
+          }
+        },
+        {
+          "name": "s2",
+          "shape_type": "AUTO_SHAPE (1)",
+          "placeholder_type": null,
+          "slide_index": 1,
+          "paragraphs": [
+            {
+              "level": 0,
+              "text": "method worked out in advance for achieving some objective tshere \u000bis a contingency",
+              "is_bullet": false
+            }
+          ],
+          "full_text": "method worked out in advance for achieving some objective tshere \u000bis a contingency",
+          "position_emu": {
+            "left": 3994007,
+            "top": 2518370
+          },
+          "position_inch": {
+            "left": 4.3679,
+            "top": 2.7541
+          }
+        },
+        {
+          "name": "s3",
+          "shape_type": "AUTO_SHAPE (1)",
+          "placeholder_type": null,
+          "slide_index": 1,
+          "paragraphs": [
+            {
+              "level": 0,
+              "text": "Microsoft Teams is a \u000bhub for teamwork in Microsoft 365 for Education.",
+              "is_bullet": false
+            }
+          ],
+          "full_text": "Microsoft Teams is a \u000bhub for teamwork in Microsoft 365 for Education.",
+          "position_emu": {
+            "left": 5938136,
+            "top": 2518370
+          },
+          "position_inch": {
+            "left": 6.494,
+            "top": 2.7541
+          }
+        },
+        {
+          "name": "s4",
+          "shape_type": "AUTO_SHAPE (1)",
+          "placeholder_type": null,
+          "slide_index": 1,
+          "paragraphs": [
+            {
+              "level": 0,
+              "text": "Get top deals, latest trends, and more",
+              "is_bullet": false
+            }
+          ],
+          "full_text": "Get top deals, latest trends, and more",
+          "position_emu": {
+            "left": 7882267,
+            "top": 2518370
+          },
+          "position_inch": {
+            "left": 8.6202,
+            "top": 2.7541
+          }
+        },
+        {
+          "name": "s5",
+          "shape_type": "AUTO_SHAPE (1)",
+          "placeholder_type": null,
+          "slide_index": 1,
+          "paragraphs": [
+            {
+              "level": 0,
+              "text": "Ownership grants the owner specific legal rights over the property, including \u000bthe right to use it,",
+              "is_bullet": false
+            }
+          ],
+          "full_text": "Ownership grants the owner specific legal rights over the property, including \u000bthe right to use it,",
+          "position_emu": {
+            "left": 9826393,
+            "top": 2518370
+          },
+          "position_inch": {
+            "left": 10.7463,
+            "top": 2.7541
+          }
+        },
+        {
+          "name": "s1",
+          "shape_type": "AUTO_SHAPE (1)",
+          "placeholder_type": null,
+          "slide_index": 1,
+          "paragraphs": [
+            {
+              "level": 0,
+              "text": "A partnership is a formal arrangement by two or more parties to manage and operate",
+              "is_bullet": false
+            }
+          ],
+          "full_text": "A partnership is a formal arrangement by two or more parties to manage and operate",
+          "position_emu": {
+            "left": 2049878,
+            "top": 2518370
+          },
+          "position_inch": {
+            "left": 2.2418,
+            "top": 2.7541
+          }
+        },
+        {
+          "name": "t2",
+          "shape_type": "AUTO_SHAPE (1)",
+          "placeholder_type": null,
+          "slide_index": 1,
+          "paragraphs": [
+            {
+              "level": 0,
+              "text": "plan in the office for handling almost any emergency",
+              "is_bullet": false
+            }
+          ],
+          "full_text": "plan in the office for handling almost any emergency",
+          "position_emu": {
+            "left": 3994007,
+            "top": 4645685
+          },
+          "position_inch": {
+            "left": 4.3679,
+            "top": 5.0806
+          }
+        },
+        {
+          "name": "t3",
+          "shape_type": "AUTO_SHAPE (1)",
+          "placeholder_type": null,
+          "slide_index": 1,
+          "paragraphs": [
+            {
+              "level": 0,
+              "text": "Keep all your content, apps, and conversations together in one place",
+              "is_bullet": false
+            }
+          ],
+          "full_text": "Keep all your content, apps, and conversations together in one place",
+          "position_emu": {
+            "left": 5938136,
+            "top": 4645685
+          },
+          "position_inch": {
+            "left": 6.494,
+            "top": 5.0806
+          }
+        },
+        {
+          "name": "t4",
+          "shape_type": "AUTO_SHAPE (1)",
+          "placeholder_type": null,
+          "slide_index": 1,
+          "paragraphs": [
+            {
+              "level": 0,
+              "text": "unlimited PDFs, daily targets, and practice questions for various bank exams.",
+              "is_bullet": false
+            }
+          ],
+          "full_text": "unlimited PDFs, daily targets, and practice questions for various bank exams.",
+          "position_emu": {
+            "left": 7882267,
+            "top": 4645685
+          },
+          "position_inch": {
+            "left": 8.6202,
+            "top": 5.0806
+          }
+        },
+        {
+          "name": "t5",
+          "shape_type": "AUTO_SHAPE (1)",
+          "placeholder_type": null,
+          "slide_index": 1,
+          "paragraphs": [
+            {
+              "level": 0,
+              "text": "Each type comes with its own set of rules and implications.",
+              "is_bullet": false
+            }
+          ],
+          "full_text": "Each type comes with its own set of rules and implications.",
+          "position_emu": {
+            "left": 9826393,
+            "top": 4645685
+          },
+          "position_inch": {
+            "left": 10.7463,
+            "top": 5.0806
+          }
+        },
+        {
+          "name": "t1",
+          "shape_type": "AUTO_SHAPE (1)",
+          "placeholder_type": null,
+          "slide_index": 1,
+          "paragraphs": [
+            {
+              "level": 0,
+              "text": "There are several types of partnership arrangements.",
+              "is_bullet": false
+            }
+          ],
+          "full_text": "There are several types of partnership arrangements.",
+          "position_emu": {
+            "left": 2049878,
+            "top": 4645685
+          },
+          "position_inch": {
+            "left": 2.2418,
+            "top": 5.0806
+          }
+        },
+        {
+          "name": "C5",
+          "shape_type": "AUTO_SHAPE (1)",
+          "placeholder_type": null,
+          "slide_index": 1,
+          "paragraphs": [
+            {
+              "level": 0,
+              "text": "Ownership",
+              "is_bullet": false
+            }
+          ],
+          "full_text": "Ownership",
+          "position_emu": {
+            "left": 9826394,
+            "top": 1700344
+          },
+          "position_inch": {
+            "left": 10.7463,
+            "top": 1.8595
+          }
+        }
+      ],
+      "titles": [
+        "2 row 5 column"
+      ],
+      "body_text": [
+        "Partnership",
+        "Plan",
+        "Team",
+        "Target",
+        "Point 1",
+        "Point 2",
+        "method worked out in advance for achieving some objective tshere \u000bis a contingency",
+        "Microsoft Teams is a \u000bhub for teamwork in Microsoft 365 for Education.",
+        "Get top deals, latest trends, and more",
+        "Ownership grants the owner specific legal rights over the property, including \u000bthe right to use it,",
+        "A partnership is a formal arrangement by two or more parties to manage and operate",
+        "plan in the office for handling almost any emergency",
+        "Keep all your content, apps, and conversations together in one place",
+        "unlimited PDFs, daily targets, and practice questions for various bank exams.",
+        "Each type comes with its own set of rules and implications.",
+        "There are several types of partnership arrangements.",
+        "Ownership"
+      ],
+      "bullet_points": [
+        {
+          "level": 0,
+          "text": "2 row 5 column"
+        },
+        {
+          "level": 0,
+          "text": "Partnership"
+        },
+        {
+          "level": 0,
+          "text": "Plan"
+        },
+        {
+          "level": 0,
+          "text": "Team"
+        },
+        {
+          "level": 0,
+          "text": "Target"
+        },
+        {
+          "level": 0,
+          "text": "Point 1"
+        },
+        {
+          "level": 0,
+          "text": "Point 2"
+        },
+        {
+          "level": 0,
+          "text": "method worked out in advance for achieving some objective tshere \u000bis a contingency"
+        },
+        {
+          "level": 0,
+          "text": "Microsoft Teams is a \u000bhub for teamwork in Microsoft 365 for Education."
+        },
+        {
+          "level": 0,
+          "text": "Get top deals, latest trends, and more"
+        },
+        {
+          "level": 0,
+          "text": "Ownership grants the owner specific legal rights over the property, including \u000bthe right to use it,"
+        },
+        {
+          "level": 0,
+          "text": "A partnership is a formal arrangement by two or more parties to manage and operate"
+        },
+        {
+          "level": 0,
+          "text": "plan in the office for handling almost any emergency"
+        },
+        {
+          "level": 0,
+          "text": "Keep all your content, apps, and conversations together in one place"
+        },
+        {
+          "level": 0,
+          "text": "unlimited PDFs, daily targets, and practice questions for various bank exams."
+        },
+        {
+          "level": 0,
+          "text": "Each type comes with its own set of rules and implications."
+        },
+        {
+          "level": 0,
+          "text": "There are several types of partnership arrangements."
+        },
+        {
+          "level": 0,
+          "text": "Ownership"
+        }
+      ]
+    }
+  ]
+}
